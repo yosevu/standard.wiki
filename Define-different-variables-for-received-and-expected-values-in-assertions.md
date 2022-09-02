@@ -7,13 +7,12 @@ describe('updateQuality', () => {
     it('increases Aged Brie's quality by one unit per day', () => {
       // Arrange
       const agedBrie =  { name: 'Aged Brie', sellIn: 2, quality: 0 };
-      const items = [ agedBrie ];
 
       // Define a static expected value.
       const expected =  { name: 'Aged Brie', sellIn: 2, quality: 1 };
 
       // Define a different received value
-      const received = updateQuality(items);
+      const received = updateQuality(agedBrie);
 
       // Assert that the received value is equal to the expected value.
       expect(received).toEqual(expected);
